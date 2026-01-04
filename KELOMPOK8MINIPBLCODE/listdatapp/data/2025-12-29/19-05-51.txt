@@ -1,0 +1,6 @@
+Tanggal : 29-12-2025
+Jam     : 19:05:51
+IP      : ::1
+Username: admin
+Password: admin
+-------------------------
